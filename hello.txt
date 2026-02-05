@@ -1,0 +1,6 @@
+Name: Luther
+Date: February 5, 2026
+
+This is my first GitHub laboratory activity.
+I learned how to cr
+eate a project, initialize Git, and push files to GitHub.
